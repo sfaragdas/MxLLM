@@ -27,6 +27,12 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 | MX-011 | [Mendix Docs MCP](https://github.com/mendixlabs/mendix-doc-mcp) | Documentation retrieval, not model editing | Apache 2.0 for code; does not add a separate documentation corpus | Reference only |
 | MX-012 | [Mx Codr](https://github.com/tgolembiewski/mx-codr) | Workflow, project conventions and tests | Reuse rights not verified | Reference only |
 | MX-013 | [MxCLI Playground](https://github.com/mendixlabs/mxcli-playground) | Demo project, tutorials and example scripts | Reuse rights not verified | Reference only |
+| MX-014 | [Domain model](https://docs.mendix.com/refguide/domain-model/) | Entities, attributes and associations | Mendix Docs; verify source revision and notices | Linked |
+| MX-015 | [Microflows](https://docs.mendix.com/refguide/microflows/) | Server-side application logic | Mendix Docs; verify source revision and notices | Linked |
+| MX-016 | [Pages](https://docs.mendix.com/refguide/pages/) | UI structure, pages and forms | Mendix Docs; verify source revision and notices | Linked |
+| MX-017 | [Access rules](https://docs.mendix.com/refguide/access-rules/) | Role-based access to records and attributes | Mendix Docs; verify source revision and notices | Linked |
+| MX-018 | [MDL Quick Reference](https://github.com/mendixlabs/mxcli/blob/main/docs/01-project/MDL_QUICK_REFERENCE.md) | Concrete MDL syntax and operations | Apache 2.0 at repo level; check revision, notices and exceptions | Linked |
+| MX-019 | [MDL Feature Matrix](https://github.com/mendixlabs/mxcli/blob/main/docs/01-project/MDL_FEATURE_MATRIX.md) | Identify supported, partial and unimplemented model features | Apache 2.0 at repo level; check revision, notices and exceptions | Linked |
 
 ## Local corpus
 
