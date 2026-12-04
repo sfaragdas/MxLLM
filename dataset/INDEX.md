@@ -36,7 +36,17 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 | MX-020 | [Become a Rapid Developer](https://academy.mendix.com/link/paths/166/Become-a-Rapid-Developer) | Academy course outline and role-based learning progression | Public catalogue only; course content requires sign-in and reuse permission is not verified | Reference only |
 | MX-021 | [Kiro Power for Studio Pro MCP](https://github.com/mendixlabs/kiropower-mendix-mcp/tree/62c2addf2adc2edf6d3edac10a1b4f7a2f1ec5e2) | MCP client workflow, conventions and development guidance | No license notice found in the pinned tree | Reference only |
 | MX-022 | [Mendix Gradle plugin](https://github.com/mendixlabs/mendix-gradle-plugin/tree/6cf4f3f3c753fcdb70985adbdf159339998c59d0) | Checks, build and automation; secondary scope | Root Apache 2.0 and NOTICE; review individual files | Linked |
+| MX-023 | [Mendix Academy public catalogue](https://academy.mendix.com/link/explore) | 7 Beginner and 4 Rapid paths; coverage only | Catalogue metadata only, no lessons or exam materials | Reference only |
+| MX-024 | [Build Your App Using a Template](https://academy.mendix.com/link/paths/139/Build-Your-App-Using-a-Template) | Beginner application development | Public course overview only | Reference only |
+| MX-025 | [Crash Course](https://academy.mendix.com/link/paths/82/Crash-Course) | Rapid track for developers with experience | Public course overview only | Reference only |
+| MX-026 | [Build a Responsive Web App](https://docs.mendix.com/quickstarts/part1/) | First-app practice in the official Docs | Mendix Docs; verify source revision and notices | Linked |
+| MX-027 | [Maia Learn](https://docs.mendix.com/refguide/maia-learn/) | Mendix learning concepts and Maia orientation | Mendix Docs; verify source revision and notices | Linked |
 
-## Local corpus
+## Acquisition checkpoint · 2026-12-04
 
-No imported source files or training-ready records yet. Add each local file here with its source ID, observed version, review state and training or evaluation split.
+- Mendix Docs: **3,884 English Markdown** files acquired privately at the pinned revision in MX-001. A full file manifest includes paths, per-file hashes and licensing review flags. Of these, 1,078 are in the initial relevance bucket; that is not approval for training.
+- MxCLI: **82 Markdown and 85 MDL** files staged privately and verified at the pinned revision in MX-010. The applicable root license and file checksums were preserved.
+- Repo survey: 264 public repositories in Mendix and 118 in Mendix Labs catalogued. Ten complete pinned trees inspected in detail. A GitHub listing is not a license grant; Mx Codr, Kiro Power and MxCLI Playground remain references.
+- Academy: **7 Beginner and 4 Rapid** public course records indexed. Lessons, exercises and exams were not copied; no reuse permission verified.
+
+No source payload is published in this repository. No training-ready records or evaluation split have been generated. Next: review the likely in-scope Markdown/MDL files, exclude legacy variants and embedded third-party material, then author and validate the first task records.
