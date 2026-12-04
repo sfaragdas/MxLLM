@@ -14,7 +14,7 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 
 | ID | Source | Coverage | Reuse note | Status |
 | --- | --- | --- | --- | --- |
-| MX-001 | [Mendix Docs repository](https://github.com/mendix/docs) | Shared concepts: data, logic, UI, security | [CC BY 4.0 at repo level](https://github.com/mendix/docs/blob/development/LICENSE); check individual files | Linked |
+| MX-001 | [Mendix Docs repository](https://github.com/mendix/docs/tree/73f599b8b4a2f498f3bb899de3082d729286a12d) | Shared concepts: data, logic, UI, security | [CC BY 4.0 at repo level](https://github.com/mendix/docs/blob/73f599b8b4a2f498f3bb899de3082d729286a12d/LICENSE); check individual files | Linked |
 | MX-002 | [Naming conventions](https://docs.mendix.com/refguide/naming-convention-best-practices/) | Names, captions, folder organization | Mendix Docs; verify source revision and notices | Linked |
 | MX-003 | [Modules](https://docs.mendix.com/refguide/modules/) | Responsibilities and module structure | Mendix Docs; verify source revision and notices | Linked |
 | MX-004 | [Project management](https://docs.mendix.com/developerportal/project-management/) | Planning and collaboration | Mendix Docs; verify source revision and notices | Linked |
@@ -23,16 +23,19 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 | MX-007 | [Consistency errors](https://docs.mendix.com/refguide/consistency-errors/) | Model verification | Mendix Docs; verify source revision and notices | Linked |
 | MX-008 | [Maia overview](https://docs.mendix.com/refguide/mendix-ai-assistance/) | Maia, custom AI provider, related capabilities | Mendix Docs; verify source revision and notices | Linked |
 | MX-009 | [Studio Pro MCP Server](https://docs.mendix.com/refguide/studio-pro-mcp-server/) | MCP for working with an app model | Mendix Docs; verify source revision and notices | Linked |
-| MX-010 | [MxCLI and its manual](https://github.com/mendixlabs/mxcli) | MDL, agent skills, example scripts and validation | [Apache 2.0 at repo level](https://github.com/mendixlabs/mxcli/blob/main/LICENSE); check exceptions and notices | Linked |
+| MX-010 | [MxCLI and its manual](https://github.com/mendixlabs/mxcli/tree/d4ae538a95adff7fe33e05e801534c1cd89e3239) | MDL, agent skills, example scripts and validation | [Apache 2.0 at repo level](https://github.com/mendixlabs/mxcli/blob/d4ae538a95adff7fe33e05e801534c1cd89e3239/LICENSE); check exceptions and notices | Linked |
 | MX-011 | [Mendix Docs MCP](https://github.com/mendixlabs/mendix-doc-mcp) | Documentation retrieval, not model editing | Apache 2.0 for code; does not add a separate documentation corpus | Reference only |
-| MX-012 | [Mx Codr](https://github.com/tgolembiewski/mx-codr) | Workflow, project conventions and tests | Reuse rights not verified | Reference only |
+| MX-012 | [Mx Codr](https://github.com/tgolembiewski/mx-codr/tree/0cd76f9b3ddd7d039cf995a13b3e39c8755965cf) | Workflow, project conventions and tests | Reuse rights not verified | Reference only |
 | MX-013 | [MxCLI Playground](https://github.com/mendixlabs/mxcli-playground) | Demo project, tutorials and example scripts | Reuse rights not verified | Reference only |
 | MX-014 | [Domain model](https://docs.mendix.com/refguide/domain-model/) | Entities, attributes and associations | Mendix Docs; verify source revision and notices | Linked |
 | MX-015 | [Microflows](https://docs.mendix.com/refguide/microflows/) | Server-side application logic | Mendix Docs; verify source revision and notices | Linked |
 | MX-016 | [Pages](https://docs.mendix.com/refguide/pages/) | UI structure, pages and forms | Mendix Docs; verify source revision and notices | Linked |
 | MX-017 | [Access rules](https://docs.mendix.com/refguide/access-rules/) | Role-based access to records and attributes | Mendix Docs; verify source revision and notices | Linked |
-| MX-018 | [MDL Quick Reference](https://github.com/mendixlabs/mxcli/blob/main/docs/01-project/MDL_QUICK_REFERENCE.md) | Concrete MDL syntax and operations | Apache 2.0 at repo level; check revision, notices and exceptions | Linked |
-| MX-019 | [MDL Feature Matrix](https://github.com/mendixlabs/mxcli/blob/main/docs/01-project/MDL_FEATURE_MATRIX.md) | Identify supported, partial and unimplemented model features | Apache 2.0 at repo level; check revision, notices and exceptions | Linked |
+| MX-018 | [MDL Quick Reference](https://github.com/mendixlabs/mxcli/blob/d4ae538a95adff7fe33e05e801534c1cd89e3239/docs/01-project/MDL_QUICK_REFERENCE.md) | Concrete MDL syntax and operations | Apache 2.0 at repo level; check revision, notices and exceptions | Linked |
+| MX-019 | [MDL Feature Matrix](https://github.com/mendixlabs/mxcli/blob/d4ae538a95adff7fe33e05e801534c1cd89e3239/docs/01-project/MDL_FEATURE_MATRIX.md) | Identify supported, partial and unimplemented model features | Apache 2.0 at repo level; check revision, notices and exceptions | Linked |
+| MX-020 | [Become a Rapid Developer](https://academy.mendix.com/link/paths/166/Become-a-Rapid-Developer) | Academy course outline and role-based learning progression | Public catalogue only; course content requires sign-in and reuse permission is not verified | Reference only |
+| MX-021 | [Kiro Power for Studio Pro MCP](https://github.com/mendixlabs/kiropower-mendix-mcp/tree/62c2addf2adc2edf6d3edac10a1b4f7a2f1ec5e2) | MCP client workflow, conventions and development guidance | No license notice found in the pinned tree | Reference only |
+| MX-022 | [Mendix Gradle plugin](https://github.com/mendixlabs/mendix-gradle-plugin/tree/6cf4f3f3c753fcdb70985adbdf159339998c59d0) | Checks, build and automation; secondary scope | Root Apache 2.0 and NOTICE; review individual files | Linked |
 
 ## Local corpus
 
