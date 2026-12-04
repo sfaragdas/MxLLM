@@ -2,6 +2,12 @@
 
 **Goal:** adapt Qwen4 to Mendix development with one shared model for Maia, MxCLI/MDL, and Studio Pro MCP. Keep training and deployment decisions separate. This is a plan, not a report of a completed run.
 
+## Dataset is the long-lived asset
+
+Keep the canonical dataset independent of the model, training library and export format. Qwen4 is the first target; Unsloth is the first candidate trainer. Neither defines the dataset schema. Generate trainer-specific examples from the same reviewed source records, rather than storing one trainer's prompts or chat template as the only copy. Keep shared Mendix reasoning and acceptance criteria separate from the Maia, MxCLI and MCP traces. Reserve task families for evaluation before creating variants or exporting examples.
+
+**First proposed example: Parking bay.** In a synthetic fleet app, add an optional parking-bay text field to the existing vehicle record. A fleet manager can edit it in the existing form and see it on the vehicle detail page. Verify it is absent initially, a sample value survives a restart, it can be cleared, and existing permissions and other vehicle records are unchanged. Capture one canonical task with separate evidence for each tool path. This is a proposed example, not a completed run or a published training record.
+
 ## 1. Prepare examples
 
 Keep reviewed Markdown sources in [dataset](../dataset/). Record version, source, permission, and what each example demonstrates. Turn approved examples into structured training records rather than feeding the raw Markdown folder directly into fine-tuning. Use a common task ID, starting model state, expected change and acceptance test. Store the tool-specific representation separately: Maia conversation and resulting model change; MDL scripts and validation; or MCP tool calls and responses. Record human interventions explicitly. Split by task family or project before training so variants of the same task cannot leak into evaluation.
