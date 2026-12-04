@@ -14,7 +14,7 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 
 | ID | Source | Coverage | Reuse note | Status |
 | --- | --- | --- | --- | --- |
-| MX-001 | [Mendix Docs repository](https://github.com/mendix/docs/tree/73f599b8b4a2f498f3bb899de3082d729286a12d) | Shared concepts: data, logic, UI, security | [CC BY 4.0 at repo level](https://github.com/mendix/docs/blob/73f599b8b4a2f498f3bb899de3082d729286a12d/LICENSE); check individual files | Linked |
+| MX-001 | [Mendix Docs repository](https://github.com/mendix/docs/tree/73f599b8b4a2f498f3bb899de3082d729286a12d) | Shared concepts: data, logic, UI, security | [CC BY 4.0 at repo level](https://github.com/mendix/docs/blob/73f599b8b4a2f498f3bb899de3082d729286a12d/LICENSE); check individual files | Imported in part |
 | MX-002 | [Naming conventions](https://docs.mendix.com/refguide/naming-convention-best-practices/) | Names, captions, folder organization | Mendix Docs; verify source revision and notices | Linked |
 | MX-003 | [Modules](https://docs.mendix.com/refguide/modules/) | Responsibilities and module structure | Mendix Docs; verify source revision and notices | Linked |
 | MX-004 | [Project management](https://docs.mendix.com/developerportal/project-management/) | Planning and collaboration | Mendix Docs; verify source revision and notices | Linked |
@@ -23,7 +23,7 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 | MX-007 | [Consistency errors](https://docs.mendix.com/refguide/consistency-errors/) | Model verification | Mendix Docs; verify source revision and notices | Linked |
 | MX-008 | [Maia overview](https://docs.mendix.com/refguide/mendix-ai-assistance/) | Maia, custom AI provider, related capabilities | Mendix Docs; verify source revision and notices | Linked |
 | MX-009 | [Studio Pro MCP Server](https://docs.mendix.com/refguide/studio-pro-mcp-server/) | MCP for working with an app model | Mendix Docs; verify source revision and notices | Linked |
-| MX-010 | [MxCLI and its manual](https://github.com/mendixlabs/mxcli/tree/d4ae538a95adff7fe33e05e801534c1cd89e3239) | MDL, agent skills, example scripts and validation | [Apache 2.0 at repo level](https://github.com/mendixlabs/mxcli/blob/d4ae538a95adff7fe33e05e801534c1cd89e3239/LICENSE); check exceptions and notices | Linked |
+| MX-010 | [MxCLI and its manual](https://github.com/mendixlabs/mxcli/tree/d4ae538a95adff7fe33e05e801534c1cd89e3239) | MDL, agent skills, example scripts and validation | [Apache 2.0 at repo level](https://github.com/mendixlabs/mxcli/blob/d4ae538a95adff7fe33e05e801534c1cd89e3239/LICENSE); check exceptions and notices | Imported in part |
 | MX-011 | [Mendix Docs MCP](https://github.com/mendixlabs/mendix-doc-mcp) | Documentation retrieval, not model editing | Apache 2.0 for code; does not add a separate documentation corpus | Reference only |
 | MX-012 | [Mx Codr](https://github.com/tgolembiewski/mx-codr/tree/0cd76f9b3ddd7d039cf995a13b3e39c8755965cf) | Workflow, project conventions and tests | Reuse rights not verified | Reference only |
 | MX-013 | [MxCLI Playground](https://github.com/mendixlabs/mxcli-playground) | Demo project, tutorials and example scripts | Reuse rights not verified | Reference only |
@@ -49,4 +49,11 @@ Give each item a stable ID. Register new finds broadly within scope, but do not 
 - Repo survey: 264 public repositories in Mendix and 118 in Mendix Labs catalogued. Ten complete pinned trees inspected in detail. A GitHub listing is not a license grant; Mx Codr, Kiro Power and MxCLI Playground remain references.
 - Academy: **7 Beginner and 4 Rapid** public course records indexed. Lessons, exercises and exams were not copied; no reuse permission verified.
 
-No source payload is published in this repository. No training-ready records or evaluation split have been generated. Next: review the likely in-scope Markdown/MDL files, exclude legacy variants and embedded third-party material, then author and validate the first task records.
+## Public repository snapshot
+
+- [Mendix Docs](sources/mendix-docs/README.md): **103** source files from the pinned revision.
+- [MxCLI](sources/mxcli/README.md): **58** source files from the pinned revision.
+- [Academy knowledge by level](academy/README.md): original notes and public references only.
+- [Mendix best-practices map](BEST_PRACTICES.md) and [source checksums](sources/SHA256SUMS.tsv).
+
+The larger acquired corpus stays private. Legacy SDK material and a batch with credential-like examples were not published. No training records or evaluation split have been generated.

@@ -1,0 +1,16 @@
+mdl 1;
+create module ChangeRefreshExample;
+
+create persistent entity ChangeRefreshExample.Customer (
+  Name: string
+);
+
+create microflow ChangeRefreshExample.RefreshChangedCustomer (
+  $Customer: ChangeRefreshExample.Customer
+)
+returns boolean
+begin
+  change $Customer (Name = 'Jane') refresh;
+  change $Customer refresh;
+  return true;
+end;

@@ -1,0 +1,3 @@
+# Mendix Docs source snapshot
+
+Source: [Mendix Docs at 73f599b](https://github.com/mendix/docs/tree/73f599b8b4a2f498f3bb899de3082d729286a12d), by Mendix and contributors. The repository applies [CC BY 4.0](LICENSE); existing notices in the files remain intact. The `upstream/` folder contains 103 original English Markdown files, unmodified. Images, downloads, and linked external material are not included. Selection is restricted to the initial project scope and excludes files flagged for embedded material, rights review or drafts, plus files with credential-like markers. This is a conservative source import, not a completed licensing review or a set of approved training examples. Relative links may refer to upstream files outside this snapshot.
